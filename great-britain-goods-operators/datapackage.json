@@ -1,0 +1,74 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "great-britain-goods-operators",
+  "title": "Great Britain goods vehicle operators",
+  "description": "Three published aggregate metrics for corporate goods vehicle operators in Great Britain, including the number authorised for at least 100 vehicles.",
+  "homepage": "https://berway.co/en/research/great-britain-goods-operators",
+  "version": "2026-12-21",
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "UK Open Government Licence v3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Traffic Commissioners · DVSA operator licence records",
+      "path": "https://www.data.gov.uk/dataset/2a67d1ee-8f1b-43a3-8bc6-e8772d162a3c/traffic-commissioners-goods-and-public-service-vehicle-operator-licence-records"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Berway",
+      "email": "aleksandr@berway.co",
+      "path": "https://berway.co/"
+    }
+  ],
+  "keywords": [
+    "great-britain",
+    "road-freight",
+    "transport-licensing",
+    "vehicle-capacity"
+  ],
+  "resources": [
+    {
+      "name": "great-britain-goods-operators-csv",
+      "path": "great-britain-goods-operators.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "Stable aggregate metric key."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Aggregate value in the units specified by the metric."
+          },
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Berway research snapshot date (UTC)."
+          }
+        ],
+        "primaryKey": [
+          "metric"
+        ]
+      },
+      "bytes": 139
+    },
+    {
+      "name": "great-britain-goods-operators-json",
+      "path": "great-britain-goods-operators.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 281,
+      "description": "JSON array containing the same aggregate rows and fields as the CSV."
+    }
+  ]
+}

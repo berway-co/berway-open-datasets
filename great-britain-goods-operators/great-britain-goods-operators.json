@@ -1,0 +1,17 @@
+[
+  {
+    "metric": "corporate_operators",
+    "value": 22749,
+    "as_of": "2026-12-21"
+  },
+  {
+    "metric": "authorised_vehicles",
+    "value": 404471,
+    "as_of": "2026-12-21"
+  },
+  {
+    "metric": "operators_at_least_100",
+    "value": 478,
+    "as_of": "2026-12-21"
+  }
+]
