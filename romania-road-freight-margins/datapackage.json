@@ -1,0 +1,74 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "romania-road-freight-margins",
+  "title": "Romania road freight margins 2025",
+  "description": "Five published aggregates from 2025 financial statements, including median net turnover in RON and median firm-level net margin.",
+  "homepage": "https://berway.co/en/research/romania-road-freight-margins",
+  "version": "2026-12-21",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Romanian Ministry of Finance · 2025 financial statements",
+      "path": "https://data.gov.ro/dataset/sitfin2025_act2026"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Berway",
+      "email": "aleksandr@berway.co",
+      "path": "https://berway.co/"
+    }
+  ],
+  "keywords": [
+    "romania",
+    "road-freight",
+    "financial-statements",
+    "profit-margins"
+  ],
+  "resources": [
+    {
+      "name": "romania-road-freight-margins-csv",
+      "path": "romania-road-freight-margins.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "Stable aggregate metric key."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Aggregate value in the units specified by the metric."
+          },
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Berway research snapshot date (UTC)."
+          }
+        ],
+        "primaryKey": [
+          "metric"
+        ]
+      },
+      "bytes": 203
+    },
+    {
+      "name": "romania-road-freight-margins-json",
+      "path": "romania-road-freight-margins.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 453,
+      "description": "JSON array containing the same aggregate rows and fields as the CSV."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "metric": "financial_records",
+    "value": 40594,
+    "as_of": "2026-12-21"
+  },
+  {
+    "metric": "turnover_sample",
+    "value": 33956,
+    "as_of": "2026-12-21"
+  },
+  {
+    "metric": "median_turnover_ron",
+    "value": 393629,
+    "as_of": "2026-12-21"
+  },
+  {
+    "metric": "margin_sample",
+    "value": 32654,
+    "as_of": "2026-12-21"
+  },
+  {
+    "metric": "median_net_margin_pct",
+    "value": 3.78,
+    "as_of": "2026-12-21"
+  }
+]
