@@ -1,0 +1,89 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "georgia-road-carriers",
+  "title": "Georgia road freight carriers",
+  "description": "Published regional counts for active road freight registrations in Georgia. Includes legal-entity counts and suppressed aggregate individual-entrepreneur counts.",
+  "homepage": "https://berway.co/en/research/georgia-road-carriers",
+  "version": "2026-12-19",
+  "licenses": [
+    {
+      "name": "LicenseRef-GeoStat-Terms-of-Use",
+      "title": "GeoStat Terms of Use",
+      "path": "https://www.geostat.ge/index.php/en/page/monacemta-gamoyenebis-pirobebi"
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Statistics Office of Georgia (GeoStat), Statistical Business Register",
+      "path": "https://br.geostat.ge/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Berway",
+      "email": "aleksandr@berway.co",
+      "path": "https://berway.co/"
+    }
+  ],
+  "keywords": [
+    "georgia",
+    "road-freight",
+    "business-register",
+    "regional-statistics"
+  ],
+  "resources": [
+    {
+      "name": "georgia-road-carriers-csv",
+      "path": "georgia-road-carriers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "GeoStat registration region."
+          },
+          {
+            "name": "total_registered",
+            "type": "integer",
+            "description": "Active registrations in the published cohort after small-group suppression."
+          },
+          {
+            "name": "legal_entities",
+            "type": "integer",
+            "description": "Corporate count, calculated as total minus the published individual-entrepreneur count."
+          },
+          {
+            "name": "individual_entrepreneurs",
+            "type": "integer",
+            "description": "Aggregate individual-entrepreneur count. Zero may indicate suppression."
+          },
+          {
+            "name": "individuals_share_pct",
+            "type": "number",
+            "description": "Published individual-entrepreneur share of post-suppression total, rounded to one decimal percentage point."
+          },
+          {
+            "name": "loaded_on",
+            "type": "date",
+            "description": "UTC date Berway loaded the GeoStat snapshot."
+          }
+        ],
+        "primaryKey": [
+          "region"
+        ]
+      },
+      "bytes": 581
+    },
+    {
+      "name": "georgia-road-carriers-json",
+      "path": "georgia-road-carriers.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2189,
+      "description": "JSON array containing the same aggregate rows and fields as the CSV."
+    }
+  ]
+}

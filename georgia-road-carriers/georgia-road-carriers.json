@@ -1,0 +1,90 @@
+[
+  {
+    "region": "Adjara AR",
+    "total_registered": 1467,
+    "legal_entities": 1076,
+    "individual_entrepreneurs": 391,
+    "individuals_share_pct": 26.7,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "The city of Tbilisi",
+    "total_registered": 1403,
+    "legal_entities": 674,
+    "individual_entrepreneurs": 729,
+    "individuals_share_pct": 52,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Imereti",
+    "total_registered": 1076,
+    "legal_entities": 189,
+    "individual_entrepreneurs": 887,
+    "individuals_share_pct": 82.4,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Samegrelo-Zemo Svaneti",
+    "total_registered": 898,
+    "legal_entities": 126,
+    "individual_entrepreneurs": 772,
+    "individuals_share_pct": 86,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Shida Kartli",
+    "total_registered": 562,
+    "legal_entities": 136,
+    "individual_entrepreneurs": 426,
+    "individuals_share_pct": 75.8,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Kvemo Kartli",
+    "total_registered": 499,
+    "legal_entities": 159,
+    "individual_entrepreneurs": 340,
+    "individuals_share_pct": 68.1,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Kakheti",
+    "total_registered": 461,
+    "legal_entities": 74,
+    "individual_entrepreneurs": 387,
+    "individuals_share_pct": 83.9,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Guria",
+    "total_registered": 342,
+    "legal_entities": 82,
+    "individual_entrepreneurs": 260,
+    "individuals_share_pct": 76,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Mtskheta-Mtianeti",
+    "total_registered": 309,
+    "legal_entities": 87,
+    "individual_entrepreneurs": 222,
+    "individuals_share_pct": 71.8,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Samtskhe-Javakheti",
+    "total_registered": 170,
+    "legal_entities": 23,
+    "individual_entrepreneurs": 147,
+    "individuals_share_pct": 86.5,
+    "loaded_on": "2026-12-19"
+  },
+  {
+    "region": "Racha-Lechkhumi and Kvemo Svaneti",
+    "total_registered": 39,
+    "legal_entities": 5,
+    "individual_entrepreneurs": 34,
+    "individuals_share_pct": 87.2,
+    "loaded_on": "2026-12-19"
+  }
+]
