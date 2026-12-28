@@ -1,0 +1,122 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "norway-road-freight-accounts",
+  "title": "Norway road freight and removal services accounts",
+  "description": "Sales, net margins and loss shares from Norwegian standalone accounts by activity and financial year.",
+  "homepage": "https://berway.co/en/research/norway-road-freight-accounts",
+  "version": "2026-12-28",
+  "licenses": [
+    {
+      "name": "NLOD-2.0",
+      "title": "NLOD 2.0",
+      "path": "https://data.norge.no/nlod/en/2.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brønnøysund Register Centre · Enhetsregisteret",
+      "path": "https://data.brreg.no/enhetsregisteret/api/dokumentasjon/en/",
+      "license": "https://data.norge.no/nlod/en/2.0/",
+      "licenseName": "NLOD 2.0",
+      "loadedOn": "2026-12-26",
+      "observedOn": "2026-12-26"
+    },
+    {
+      "title": "Brønnøysund Register Centre · Regnskapsregisteret, structured annual accounts",
+      "path": "https://data.norge.no/en/datasets/8132460c-91ab-3950-a54b-a54ee20c62e9/regnskapsregisteret",
+      "license": "https://data.norge.no/nlod/en/2.0/",
+      "licenseName": "NLOD 2.0",
+      "loadedOn": "2026-12-27",
+      "observedOn": "2026-12-27"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Berway",
+      "path": "https://berway.co"
+    }
+  ],
+  "resources": [
+    {
+      "name": "norway-road-freight-accounts-csv",
+      "path": "norway-road-freight-accounts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1221,
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Calendar-year accounts, EMTA release quarter, or ISO snapshot date for French register figures."
+          },
+          {
+            "name": "activity",
+            "type": "string",
+            "description": "Activity classification code in the national register. Read it as text."
+          },
+          {
+            "name": "size_band",
+            "type": "string",
+            "description": "2024 French employee size band, including unknown. all denotes an unstratified activity."
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "Measure identifier with scope and units defined in this README."
+          },
+          {
+            "name": "n",
+            "type": "integer",
+            "description": "Number of legal entities contributing to the published measure."
+          },
+          {
+            "name": "missing_n",
+            "type": "integer",
+            "description": "Snapshot cohort members without a usable contribution. Empty when coverage is complete or the row is a registry count."
+          },
+          {
+            "name": "coverage_pct",
+            "type": "number",
+            "description": "Share of the snapshot cohort contributing to the measure, in percentage points. Empty for a registry count."
+          },
+          {
+            "name": "p25",
+            "type": "number",
+            "description": "25th percentile across contributing companies."
+          },
+          {
+            "name": "median",
+            "type": "number",
+            "description": "50th percentile across contributing companies."
+          },
+          {
+            "name": "p75",
+            "type": "number",
+            "description": "75th percentile across contributing companies."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Legal-entity count or percentage of loss-making companies. Distribution rows use the quartile fields."
+          }
+        ],
+        "primaryKey": [
+          "period",
+          "activity",
+          "size_band",
+          "metric"
+        ]
+      }
+    },
+    {
+      "name": "norway-road-freight-accounts-json",
+      "path": "norway-road-freight-accounts.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 4537,
+      "description": "JSON array containing the same aggregate rows as the CSV."
+    }
+  ]
+}
