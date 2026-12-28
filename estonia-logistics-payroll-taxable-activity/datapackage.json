@@ -1,0 +1,127 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "estonia-logistics-payroll-taxable-activity",
+  "title": "Estonia logistics payroll taxes and taxable activity",
+  "description": "Quarterly labour taxes, state taxes, taxable turnover and employment for Estonian logistics companies by EMTAK activity.",
+  "homepage": "https://berway.co/en/research/estonia-logistics-payroll-taxable-activity",
+  "version": "2026-12-28",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "LicenseRef-EMTA-Open-Data",
+      "title": "EMTA Open Data terms",
+      "path": "https://www.emta.ee/en/business-client/board-news-and-contact/news-press-information-statistics/statistics-and-open-data#open-data-of-the-estonian-tax-and-customs-board"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Centre of Registers and Information Systems (RIK) · e-Business Register",
+      "path": "https://avaandmed.ariregister.rik.ee/en/terms-service",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "loadedOn": "2026-12-25",
+      "observedOn": "2026-12-24"
+    },
+    {
+      "title": "Estonian Tax and Customs Board (EMTA) · Taxes paid, turnover and number of employees",
+      "path": "https://www.emta.ee/en/business-client/board-news-and-contact/news-press-information-statistics/statistics-and-open-data#taxes-paid-turnover-and-number-of-employees",
+      "license": "https://www.emta.ee/en/business-client/board-news-and-contact/news-press-information-statistics/statistics-and-open-data#open-data-of-the-estonian-tax-and-customs-board",
+      "licenseName": "EMTA Open Data terms",
+      "loadedOn": "2026-12-27",
+      "observedOn": "2026-10-10"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Berway",
+      "path": "https://berway.co"
+    }
+  ],
+  "resources": [
+    {
+      "name": "estonia-logistics-payroll-taxable-activity-csv",
+      "path": "estonia-logistics-payroll-taxable-activity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 18666,
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Calendar-year accounts, EMTA release quarter, or ISO snapshot date for French register figures."
+          },
+          {
+            "name": "activity",
+            "type": "string",
+            "description": "Activity classification code in the national register. Read it as text."
+          },
+          {
+            "name": "size_band",
+            "type": "string",
+            "description": "2024 French employee size band, including unknown. all denotes an unstratified activity."
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "Measure identifier with scope and units defined in this README."
+          },
+          {
+            "name": "n",
+            "type": "integer",
+            "description": "Number of legal entities contributing to the published measure."
+          },
+          {
+            "name": "missing_n",
+            "type": "integer",
+            "description": "Snapshot cohort members without a usable contribution. Empty when coverage is complete or the row is a registry count."
+          },
+          {
+            "name": "coverage_pct",
+            "type": "number",
+            "description": "Share of the snapshot cohort contributing to the measure, in percentage points. Empty for a registry count."
+          },
+          {
+            "name": "p25",
+            "type": "number",
+            "description": "25th percentile across contributing companies."
+          },
+          {
+            "name": "median",
+            "type": "number",
+            "description": "50th percentile across contributing companies."
+          },
+          {
+            "name": "p75",
+            "type": "number",
+            "description": "75th percentile across contributing companies."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Legal-entity count or percentage of loss-making companies. Distribution rows use the quartile fields."
+          }
+        ],
+        "primaryKey": [
+          "period",
+          "activity",
+          "size_band",
+          "metric"
+        ]
+      }
+    },
+    {
+      "name": "estonia-logistics-payroll-taxable-activity-json",
+      "path": "estonia-logistics-payroll-taxable-activity.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 68620,
+      "description": "JSON array containing the same aggregate rows as the CSV."
+    }
+  ]
+}
