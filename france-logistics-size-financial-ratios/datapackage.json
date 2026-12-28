@@ -1,0 +1,122 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "france-logistics-size-financial-ratios",
+  "title": "France logistics company size and financial ratios",
+  "description": "French logistics legal-unit counts, open establishment distributions and standalone accounts by NAF activity and reported workforce band.",
+  "homepage": "https://berway.co/en/research/france-logistics-size-financial-ratios",
+  "version": "2026-12-28",
+  "licenses": [
+    {
+      "name": "etalab-2.0",
+      "title": "Licence Ouverte 2.0 / Etalab 2.0",
+      "path": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "INSEE · Base Sirene, legal units and establishments via Annuaire des Entreprises",
+      "path": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret",
+      "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+      "licenseName": "Licence Ouverte 2.0 / Etalab 2.0",
+      "loadedOn": "2026-12-27",
+      "observedOn": "2026-12-27"
+    },
+    {
+      "title": "Ministry of the Economy (DGE/DNUM) · Ratios Financiers (BCE / INPI)",
+      "path": "https://www.data.gouv.fr/datasets/ratios-financiers-bce-inpi",
+      "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+      "licenseName": "Licence Ouverte 2.0 / Etalab 2.0",
+      "loadedOn": "2026-12-27",
+      "observedOn": "2026-09-15"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Berway",
+      "path": "https://berway.co"
+    }
+  ],
+  "resources": [
+    {
+      "name": "france-logistics-size-financial-ratios-csv",
+      "path": "france-logistics-size-financial-ratios.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 27133,
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Calendar-year accounts, EMTA release quarter, or ISO snapshot date for French register figures."
+          },
+          {
+            "name": "activity",
+            "type": "string",
+            "description": "Activity classification code in the national register. Read it as text."
+          },
+          {
+            "name": "size_band",
+            "type": "string",
+            "description": "2024 French employee size band, including unknown. all denotes an unstratified activity."
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "Measure identifier with scope and units defined in this README."
+          },
+          {
+            "name": "n",
+            "type": "integer",
+            "description": "Number of legal entities contributing to the published measure."
+          },
+          {
+            "name": "missing_n",
+            "type": "integer",
+            "description": "Snapshot cohort members without a usable contribution. Empty when coverage is complete or the row is a registry count."
+          },
+          {
+            "name": "coverage_pct",
+            "type": "number",
+            "description": "Share of the snapshot cohort contributing to the measure, in percentage points. Empty for a registry count."
+          },
+          {
+            "name": "p25",
+            "type": "number",
+            "description": "25th percentile across contributing companies."
+          },
+          {
+            "name": "median",
+            "type": "number",
+            "description": "50th percentile across contributing companies."
+          },
+          {
+            "name": "p75",
+            "type": "number",
+            "description": "75th percentile across contributing companies."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Legal-entity count or percentage of loss-making companies. Distribution rows use the quartile fields."
+          }
+        ],
+        "primaryKey": [
+          "period",
+          "activity",
+          "size_band",
+          "metric"
+        ]
+      }
+    },
+    {
+      "name": "france-logistics-size-financial-ratios-json",
+      "path": "france-logistics-size-financial-ratios.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 112577,
+      "description": "JSON array containing the same aggregate rows as the CSV."
+    }
+  ]
+}
